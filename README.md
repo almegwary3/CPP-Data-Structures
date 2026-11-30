@@ -1,6 +1,6 @@
 ﻿# CPP Data Structures
 
-A collection of C++ implementations and practice exercises covering fundamental data structures.
+A collection of C++ implementations and practical exercises covering fundamental data structures.
 
 ## Topics
 
@@ -11,10 +11,17 @@ A collection of C++ implementations and practice exercises covering fundamental 
 - Circular Queues
 - Heaps
 
+## Goals
+
+- Understand how fundamental data structures work.
+- Practice implementing data structures using C++.
+- Learn how data structures organize and manage data.
+- Improve problem-solving and programming skills.
+
 ## Language
 
-C++
+- C++
 
-## Purpose
+---
 
-This repository contains my learning journey and practical implementations of data structures using C++.
+This repository is part of my continuous learning journey in data structures and C++ programming.
